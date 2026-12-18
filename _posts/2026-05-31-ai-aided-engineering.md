@@ -6,8 +6,6 @@ image: /assets/img/cae-vs-aae.png
 thumbnail: /assets/img/cae-vs-aae.png
 ---
 
-# From CAE to AAE: The Next Paradigm Shift in Engineering
-
 Computer-Aided Engineering (CAE) has been the indispensable backbone of engineering since the 1960s. The Finite Element Method (FEM) revolutionized structural analysis, and the Finite Volume Method (FVM) followed, becoming the foundation of modern computational fluid dynamics. I still have a copy of Patankar's textbook on my shelf.
 
 After more than half a century, a paradigm shift is coming. I call it **AI-Aided Engineering, or AAE**. It has two distinct branches.

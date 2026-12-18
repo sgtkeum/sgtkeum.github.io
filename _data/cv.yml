@@ -1,10 +1,9 @@
 cv:
   name: SeungHwan Keum
-  label: Staff Researcher
-  email: seunghwan.keum@gm.com
-  location: Warren, MI
+  label: Senior Technical Marketing Engineer - Physics AI
+  location: Michigan
   image: ""
-  summary: Staff Researcher at General Motors R&D, working at the intersection of Scientific Machine Learning and computational engineering. Focused on developing robust, industrially deployable SciML frameworks for automotive CFD and external aerodynamics.
+  summary: Senior Technical Marketing Engineer for Physics AI at NVIDIA, working at the intersection of Scientific Machine Learning and computational engineering. Previously a Staff Researcher at General Motors R&D, developing robust, industrially deployable SciML frameworks for automotive CFD and external aerodynamics.
 
   social_networks:
     - network: GitHub
@@ -25,12 +24,18 @@ cv:
           - "Dissertation: An improved representative interactive flamelet model accounting for evaporation effect in reaction space (RIF-ER)"
 
     Experience:
+      - company: NVIDIA
+        position: Senior Technical Marketing Engineer - Physics AI
+        start_date: 2026
+        end_date: present
+        summary: Bridging the gap between machine learning research and industrial engineering practice, with a focus on making Scientific Machine Learning (SciML) a reliable tool in day-to-day computational engineering workflows.
+
       - company: General Motors R&D
         position: Staff Researcher
         location: Warren, MI
         start_date: 2010
-        end_date: present
-        summary: Developing industrially deployable Scientific Machine Learning (SciML) frameworks for automotive computational fluid dynamics, with focus on external aerodynamics, uncertainty quantification, out-of-distribution detection, and transfer learning.
+        end_date: 2026
+        summary: Developed industrially deployable Scientific Machine Learning (SciML) frameworks for automotive computational fluid dynamics, with focus on external aerodynamics, uncertainty quantification, out-of-distribution detection, and transfer learning.
         highlights:
           - SciML surrogate modeling for automotive external aerodynamics
           - Uncertainty quantification and out-of-distribution detection for engineering ML pipelines
