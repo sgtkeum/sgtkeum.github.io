@@ -43,6 +43,24 @@ cv:
           - Combustion modeling and plasma ignition simulation (prior focus)
 
     Publications:
+      - title: "An End-to-End Pipeline for CAE Surrogates: Out-of-Distribution Detection, Uncertainty Quantification and Transfer Learning on SimJEB and DeepJEB"
+        authors:
+          - SeungHwan Keum
+          - K Tangsali
+          - A Ghasemi
+          - MA Nabian
+        publisher: arXiv preprint
+        releaseDate: 2026
+        url: https://doi.org/10.48550/arXiv.2612.12282
+
+      - title: "Bracketing Inference with Uncertainty Quantification: A Reliability Pipeline for Neural Aerodynamic Surrogates"
+        authors:
+          - SeungHwan Keum
+          - A Warey
+        publisher: Research Square preprint
+        releaseDate: 2026
+        url: https://doi.org/10.21203/rs.3.rs-9775673/v1
+
       - title: "Adapting Automotive Aerodynamics Surrogates to New Vehicle Families via Transfer Learning"
         authors:
           - SeungHwan Keum
@@ -50,6 +68,20 @@ cv:
         publisher: arXiv preprint
         releaseDate: 2026
         url: https://doi.org/10.48550/arXiv.2605.27968
+
+      - title: "Automotive Aerodynamics Surrogate Modeling using NVIDIA PhysicsNeMo on Mid-Sized SUV GM Dataset"
+        authors:
+          - SeungHwan Keum
+          - V Raul
+          - R Grover
+          - S Parrish
+          - R Ranade
+          - A Ghasemi
+          - A Kamenev
+          - S Tadepalli
+        publisher: WCX SAE World Congress Experience
+        releaseDate: 2026
+        url: https://doi.org/10.4271/2026-01-0600
 
       - title: "A semi-empirical laminar-to-turbulent flame transition model coupled with G equation for early flame kernel development and combustion in spark-ignition engines"
         authors:
