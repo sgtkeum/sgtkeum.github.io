@@ -43,6 +43,14 @@ cv:
           - Combustion modeling and plasma ignition simulation (prior focus)
 
     Publications:
+      - title: "Adapting Automotive Aerodynamics Surrogates to New Vehicle Families via Transfer Learning"
+        authors:
+          - SeungHwan Keum
+          - A Warey
+        publisher: arXiv preprint
+        releaseDate: 2026
+        url: https://doi.org/10.48550/arXiv.2605.27968
+
       - title: "A semi-empirical laminar-to-turbulent flame transition model coupled with G equation for early flame kernel development and combustion in spark-ignition engines"
         authors:
           - SeungHwan Keum
